@@ -156,7 +156,7 @@ s
 | `POST /events/:id/register`    | `EVENT_REGISTRATION_SUCCESS`   | `UNAUTHORIZED`, `FORBIDDEN`, `VALIDATION_ERROR`, `NOT_FOUND`, `CONFLICT` |
 | `DELETE /events/:id/register`  | `EVENT_UNREGISTRATION_SUCCESS` | `UNAUTHORIZED`, `FORBIDDEN`, `VALIDATION_ERROR`, `NOT_FOUND`             |
 
-Note: Any unknown route returns `ROUTE_NOT_FOUND`. Unexpected server/runtime issues return `INTERNAL_ERROR`.
+Note:- Any unknown route returns `ROUTE_NOT_FOUND`. Unexpected server/runtime issues return `INTERNAL_ERROR`.
 
 ## Notes
 
